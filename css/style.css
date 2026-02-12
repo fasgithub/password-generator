@@ -1,0 +1,122 @@
+:root {
+    --color: white;
+    --p-color: #D5D4D8;
+    --border-color: #2F3E53;
+    --generate-button-bg-color: #10B981;
+    --button-border-radius: 6px;
+    --button-font-size: 15px;
+    --button-password-color: #55F991;
+    --button-password-hover-bg-color: #36518a;
+    --bg-color: #1F2937;
+    --button-password-bg-color: #273549;
+}
+
+body {
+    background-color: var(--bg-color);
+    font-family: "Karla", sans-serif;
+    width: 550px;
+    height: 550px;
+}
+
+
+
+h1 {
+    margin: 0;
+    color: var(--color);
+    font-size: 40px;
+    font-weight: 800;
+    letter-spacing: -1px;
+    line-height: 40px;
+}
+
+p {
+    margin: 10px 0 0 0;
+    color: var(--p-color);
+    font-size: 17px;
+}
+
+button {
+    cursor: pointer;
+    font-size: var(--button-font-size);
+    letter-spacing: 0.5px;
+    border: none;
+    border-radius: var(--button-border-radius)
+}
+
+.container {
+    padding: 115px 52px;
+}
+
+.password-button {
+    width: 210px;
+    height: 40px;
+    color: var(--button-password-color);
+    background-color: var(--button-password-bg-color);
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+.password-button:hover {
+    background-color: #4ADF86;
+    transform: scale(1.03);
+    color: #000000;
+}
+
+
+.password-button:active {
+    transform: scale(0.98);
+}
+
+.password-button:after {
+    content: attr(data-tooltip);
+    position: absolute;
+    bottom: 120%;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #333;
+    color: #fff;
+    padding: 5px 10px;
+    white-space: nowrap;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s;
+}
+
+.password-button:hover::after {
+    opacity: 1;
+}
+
+#main-section {
+    border-bottom: 1px solid var(--border-color);
+}
+
+#generate-button {
+    width: 190px;
+    height: 40px;
+    margin: 50px 0 35px 0;
+    color: var(--color);
+    background-color: var(--generate-button-bg-color);
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+#generate-button:hover {
+    transform: scale(1.03);
+}
+
+#generate-button:active {
+    transform: scale(0.98);
+}
+
+#generated-password-section {
+    visibility: hidden;
+    margin-top: 35px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.span {
+    display: block;
+    color: #4ADF86;
+}
+
+
