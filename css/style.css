@@ -64,7 +64,7 @@ button {
     transform: scale(0.98);
 }
 
-#generated-password-section {
+#password-section {
     visibility: hidden;
     margin-top: 35px;
     display: flex;
