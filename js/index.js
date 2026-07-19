@@ -6,13 +6,14 @@ const PASSWORD_LENGTH = 15
 const pwd1 = document.getElementById("pwd1")
 const pwd2 = document.getElementById("pwd2")
 
-const passwordButtons = document.querySelectorAll(".password-button")
+const passwordButtons = document.querySelectorAll(".password-btn")
+const generatedPasswordSection = document.getElementById("generated-password-section")
 
-function beginProcess(){
+document.getElementById("generate-btn").addEventListener("click", function(){
     pwd1.textContent = generatePassword()
     pwd2.textContent = generatePassword()
-    document.getElementById("generated-password-section").style.visibility = "visible"
-}
+    generatedPasswordSection.style.visibility = "visible"
+})
 
 function generatePassword(){
     let password = ""
@@ -32,6 +33,6 @@ passwordButtons.forEach(function (button) {
 
         setTimeout(() => {
             this.setAttribute("data-tooltip", originalTooltipText)
-        }, 1000)
+        }, 500)
     })
 })
